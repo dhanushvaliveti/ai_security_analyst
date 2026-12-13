@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ALERT-001",
+    "rule": "R1",
+    "title": "200 failed logins from 203.0.113.50 across 41 usernames",
+    "time": "2026-03-14T02:10:00Z",
+    "severity_hint": "high",
+    "related_ips": [
+      "203.0.113.50"
+    ],
+    "related_users": [
+      "admin",
+      "administrator",
+      "anita",
+      "arjun",
+      "arun",
+      "asha",
+      "backup",
+      "deepa",
+      "divya",
+      "finance",
+      "ganesh",
+      "guest",
+      "hr",
+      "info",
+      "isha",
+      "kavya",
+      "kiran",
+      "lakshmi",
+      "leela",
+      "manoj",
+      "meera",
+      "nikhil",
+      "nisha",
+      "omar",
+      "pooja",
+      "rahul",
+      "ravi",
+      "rohan",
+      "root",
+      "sanjay",
+      "service",
+      "sneha",
+      "support",
+      "suresh",
+      "tarun",
+      "test",
+      "tina",
+      "user",
+      "varun",
+      "vikram",
+      "zara"
+    ],
+    "evidence_count": 200,
+    "evidence_ids": [
+      "auth-00001",
+      "auth-00002",
+      "auth-00003",
+      "auth-00004",
+      "auth-00005",
+      "auth-00006",
+      "auth-00007",
+      "auth-00008",
+      "auth-00009",
+      "auth-00010",
+      "auth-00011",
+      "auth-00012",
+      "auth-00013",
+      "auth-00014",
+      "auth-00015",
+      "auth-00016",
+      "auth-00017",
+      "auth-00018",
+      "auth-00019",
+      "auth-00020"
+    ]
+  },
+  {
+    "id": "ALERT-002",
+    "rule": "R2",
+    "title": "Successful login as 'priya' from 203.0.113.50 after 200 failures",
+    "time": "2026-03-14T02:14:05Z",
+    "severity_hint": "high",
+    "related_ips": [
+      "203.0.113.50"
+    ],
+    "related_users": [
+      "priya"
+    ],
+    "evidence_count": 201,
+    "evidence_ids": [
+      "auth-00201",
+      "auth-00001",
+      "auth-00002",
+      "auth-00003",
+      "auth-00004",
+      "auth-00005",
+      "auth-00006",
+      "auth-00007",
+      "auth-00008",
+      "auth-00009",
+      "auth-00010",
+      "auth-00011",
+      "auth-00012",
+      "auth-00013",
+      "auth-00014",
+      "auth-00015",
+      "auth-00016",
+      "auth-00017",
+      "auth-00018",
+      "auth-00019"
+    ]
+  },
+  {
+    "id": "ALERT-003",
+    "rule": "R4",
+    "title": "'priya' downloaded 500 MB from HR folder",
+    "time": "2026-03-14T02:20:00Z",
+    "severity_hint": "medium",
+    "related_ips": [
+      "192.0.2.20"
+    ],
+    "related_users": [
+      "priya"
+    ],
+    "evidence_count": 1,
+    "evidence_ids": [
+      "file-00007"
+    ]
+  },
+  {
+    "id": "ALERT-004",
+    "rule": "R5",
+    "title": "500 MB sent from 192.0.2.20 to external 198.51.100.77",
+    "time": "2026-03-14T02:25:00Z",
+    "severity_hint": "high",
+    "related_ips": [
+      "192.0.2.20",
+      "198.51.100.77"
+    ],
+    "related_users": [],
+    "evidence_count": 1,
+    "evidence_ids": [
+      "fw-00002"
+    ]
+  },
+  {
+    "id": "ALERT-005",
+    "rule": "R5",
+    "title": "400 MB sent from 192.0.2.20 to external 198.51.100.20",
+    "time": "2026-03-14T03:00:00Z",
+    "severity_hint": "high",
+    "related_ips": [
+      "192.0.2.20",
+      "198.51.100.20"
+    ],
+    "related_users": [],
+    "evidence_count": 1,
+    "evidence_ids": [
+      "fw-00004"
+    ]
+  },
+  {
+    "id": "ALERT-006",
+    "rule": "R3",
+    "title": "'ravi' logged in after 2 failed attempts from 192.0.2.10",
+    "time": "2026-03-14T09:06:15Z",
+    "severity_hint": "low",
+    "related_ips": [
+      "192.0.2.10"
+    ],
+    "related_users": [
+      "ravi"
+    ],
+    "evidence_count": 3,
+    "evidence_ids": [
+      "auth-00261",
+      "auth-00262",
+      "auth-00265"
+    ]
+  }
+]
